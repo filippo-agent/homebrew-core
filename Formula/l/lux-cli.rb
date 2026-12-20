@@ -4,6 +4,7 @@ class LuxCli < Formula
   url "https://github.com/lumen-oss/lux/archive/refs/tags/v0.55.10.tar.gz"
   sha256 "6636da68d35b8d3b49757c1d63f7371533dbe3d0703e3295c07b06f8f831f435"
   license "LGPL-3.0-or-later"
+  revision 1
   head "https://github.com/lumen-oss/lux.git", branch: "main"
 
   livecheck do
