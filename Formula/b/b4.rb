@@ -6,7 +6,7 @@ class B4 < Formula
   url "https://files.pythonhosted.org/packages/3b/89/70da0dcb6a75833a388aeb15aef12d859950793f8ce68faff757df97d1e3/b4-0.16.0.tar.gz"
   sha256 "071823a1e904508a6fd9aaf8cc2f9a92697e1dfa270000b4d1130015b56f4137"
   license "GPL-2.0-or-later"
-  revision 2
+  revision 3
 
   bottle do
     manifest_sha256 "2e8ac844e9bf18704feae8950799372680a2a7770146fce10b581f9deb55c5aa"
