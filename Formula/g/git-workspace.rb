@@ -4,6 +4,7 @@ class GitWorkspace < Formula
   url "https://github.com/orf/git-workspace/archive/refs/tags/v1.11.0.tar.gz"
   sha256 "e2cf64219d6235a587448bef093224ceccc144697e2e3ebad2380236f2373404"
   license "MIT"
+  revision 1
   head "https://github.com/orf/git-workspace.git", branch: "master"
 
   no_autobump! because: :bumped_by_upstream
