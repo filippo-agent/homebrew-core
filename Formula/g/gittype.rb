@@ -4,6 +4,7 @@ class Gittype < Formula
   url "https://github.com/unhappychoice/gittype/archive/refs/tags/v0.10.5.tar.gz"
   sha256 "2b9930fd295842ab753e56fe39a544cb2fbc00afe631b749795960b8ad6d888e"
   license "MIT"
+  revision 1
   head "https://github.com/unhappychoice/gittype.git", branch: "main"
 
   bottle do
