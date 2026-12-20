@@ -4,6 +4,7 @@ class Sheldon < Formula
   url "https://github.com/rossmacarthur/sheldon/archive/refs/tags/0.8.6.tar.gz"
   sha256 "125f84ee020b0801845b2a55b28049ca9b36fa54f0dc6b49abd3970c6f66498a"
   license any_of: ["Apache-2.0", "MIT"]
+  revision 1
   head "https://github.com/rossmacarthur/sheldon.git", branch: "trunk"
 
   bottle do
