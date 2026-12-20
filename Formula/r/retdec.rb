@@ -67,6 +67,8 @@ class Retdec < Formula
     resolves "https://github.com/avast/authenticode-parser/issues/23"
   end
 
+  deny_network_access!
+
   def install
     # Workaround for CMake 4 compatibility with multiple vendored deps
     ENV["CMAKE_POLICY_VERSION_MINIMUM"] = "3.5"
