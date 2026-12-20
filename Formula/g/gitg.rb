@@ -4,6 +4,7 @@ class Gitg < Formula
   url "https://download.gnome.org/sources/gitg/50/gitg-50.tar.xz"
   sha256 "331216a86920cd4e8ab9b0036e63cecb3e1a1d1162c61aa31bd6924e985a8154"
   license "GPL-2.0-or-later"
+  revision 1
 
   livecheck do
     url :stable
