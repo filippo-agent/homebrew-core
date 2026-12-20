@@ -23,6 +23,8 @@ class Reposurgeon < Formula
     depends_on "gawk" => :build
   end
 
+  deny_network_access!
+
   def install
     ENV.append_path "GEM_PATH", formula_opt_libexec("asciidoctor")
     system "make"
