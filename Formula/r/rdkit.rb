@@ -52,6 +52,8 @@ class Rdkit < Formula
     deps("postgresql").map(&:to_formula).sort_by(&:version)
   end
 
+  deny_network_access!
+
   def install
     odie "Too many postgresql dependencies!" if postgresqls.count > 2
     (buildpath/"better_enums").install resource("better_enums")
