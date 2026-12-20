@@ -4,6 +4,7 @@ class SemCli < Formula
   url "https://github.com/Ataraxy-Labs/sem/archive/refs/tags/v0.30.1.tar.gz"
   sha256 "6222e5f74b6694c16154f2585b8bd9964010befabf1ee916d55af8a459b31dfe"
   license any_of: ["MIT", "Apache-2.0"]
+  revision 1
   head "https://github.com/Ataraxy-Labs/sem.git", branch: "main"
 
   bottle do
