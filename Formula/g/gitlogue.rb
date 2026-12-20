@@ -4,6 +4,7 @@ class Gitlogue < Formula
   url "https://github.com/unhappychoice/gitlogue/archive/refs/tags/v0.12.2.tar.gz"
   sha256 "a2376359c8fa878da94b273513fad649085ce3c4a4d4efd61acb124530172e7e"
   license "ISC"
+  revision 1
   head "https://github.com/unhappychoice/gitlogue.git", branch: "main"
 
   bottle do
