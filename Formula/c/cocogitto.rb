@@ -4,6 +4,7 @@ class Cocogitto < Formula
   url "https://github.com/cocogitto/cocogitto/archive/refs/tags/7.0.0.tar.gz"
   sha256 "cc00dacf1dd12b63976b0ca3c4ec383f902a95ed148968ccd35d9a174f66966f"
   license "MIT"
+  revision 1
 
   bottle do
     manifest_sha256 "e7d17df0d1affb177449fb856cb0cefa25b9b458ede13dcb2cc1985f7ddf1fe7"
