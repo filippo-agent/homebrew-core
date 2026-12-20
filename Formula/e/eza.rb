@@ -4,6 +4,7 @@ class Eza < Formula
   url "https://github.com/eza-community/eza/archive/refs/tags/v0.23.5.tar.gz"
   sha256 "bbf179f2611c904014431740b559e8055276c12fcf978a7e31c271663548337f"
   license "EUPL-1.2"
+  revision 1
   head "https://github.com/eza-community/eza.git", branch: "main"
 
   bottle do
