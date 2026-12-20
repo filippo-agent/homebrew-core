@@ -237,6 +237,8 @@ class Mikutter < Formula
     sha256 "891fa1de2cdccad5f9e03936569c3c15d413d8c6658e2edfe439d9386d169b62"
   end
 
+  deny_network_access!
+
   def install
     (lib/"mikutter/vendor").mkpath
     (buildpath/"vendor/cache").mkpath
